@@ -1,177 +1,358 @@
 /* BODY*/
 body {
-font-family: "Roboto", sans-serif;
-color:#434455;
-line-height: 1.5;
-background-color:#ffffff;
+  font-family: "Roboto", sans-serif;
+  color: #434455;
+  line-height: 1.5;
+  background-color: #ffffff;
+}
+
+/* FLEX */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+p {
+  margin: 0;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding-left: 0;
+}
+/*  Допускається глобальне скидання стилів за селектором тегу для елементів <h1>...<h6>, <p> і <ul>. */
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: currentColor;
+}
+.container {
+  max-width: 1158px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /*HEADER*/
 
-ul {list-style-type: none;}
+.page-header {
+  border-bottom: 1px solid #e7e9fc;
+}
+.page-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-a {text-decoration: none;
-color: currentColor}
+.navigation {
+  display: flex;
+  align-items: center;
+}
 
 .web-studio-logo {
-font-family: "Raleway", sans-serif;
-font-size: 18px;
-font-weight: 700;
-text-transform: uppercase;
-color: #4d5ae5;
-line-height: 1.17;
-letter-spacing: 0.03em;
-    
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #4d5ae5;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
 }
 .web-studio-logo span {
-color: #2e2f42;}
+  color: #2e2f42;
+}
+.navigation .web-studio-logo {
+  margin-right: 76px;
+  padding: 24px 0;
+}
 
+.top-menu {
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  display: flex;
+  gap: 40px;
+}
+.top-menu .top-menu-item {
+  color: #2e2f42;
+  display: block;
+  padding: 24px 0;
+}
 
-.info-list {
-font-weight: 500;
-letter-spacing: 0.02em;
-color: #2e2f42;}
+.top-menu a:hover,
+.top-menu a:focus {
+  color: #404bbf;
+}
 
-.info-list:hover, .info-list:focus {
-color:#404BBF}
+address .menu-contacts {
+  font-style: normal;
+  display: flex;
+  margin-left: 332px;
+  gap: 40px;
+}
 
-address {
-font-style: normal}
+.menu-contacts .contacts-item {
+  color: #434455;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
 
-.contacts-list .contacts-item {
-color:#434455;
-font-weight: 400;
-letter-spacing: 0.02em;}
-
-.contacts-item:hover,
-.contacts-item:focus {
-color: #404BBF;}
+.menu-contacts li {
+  margin-right: 40px;
+}
+.menu-contacts:last-child li {
+  margin-right: 0;
+}
+.menu-contacts a:hover,
+.menu-contacts a:focus {
+  color: #404bbf;
+}
 
 /*MAIN*/
+.section {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
 /*solutions*/
 
+.section.main-page {
+  background-color: #2e2f42;
+  padding: 188px 0;
+  text-align: center;
+}
 .main-page {
-text-align: center;
-color: #fff;
-letter-spacing: 0.02em;
-background-color: #2E2F42;}
-
-.main-page .main-header {
-font-size: 56px;
-font-weight: 700;
-line-height: 1.07;
-letter-spacing: 0.02em;
-color: #fff;}
+  text-align: center;
+  color: #fff;
+  letter-spacing: 0.02em;
+  background-color: #2e2f42;
+}
+.section .main-page-header {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.07;
+  letter-spacing: 0.02em;
+  color: #fff;
+  max-width: 496px;
+  margin: 0 auto;
+}
 
 .main-page .service-button {
-line-height: 1.5;
-font-weight: 500;
-letter-spacing: 0.04em;
-color: #fff;
-background-color: #4D5AE5;}
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background-color: #4d5ae5;
+  margin-top: 68px;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 4px;
+  display: block;
+  margin: 48px auto 0;
+  min-width: 169px;
+  cursor: pointer;
+}
 
- .main-page .service-button:hover,
- .main-page .service-button:focus {
-background-color: #404BBF;
-cursor: pointer;
- }
+.section.main-page .service-button:hover,
+.section:first-child .service-button:focus {
+  background-color: #404bbf;
+  cursor: pointer;
+}
 
- /*OUT BENEFITS*/
+/*OUT BENEFITS*/
 
- .main-benefits .section-header {
-font-size: 36px;
-font-weight: 500;
-line-height: 1.2;
-letter-spacing: 0.02em;
-text-align: center;
-text-transform: capitalize;
-color: #2E2F42;}
+.section.main-benefits {
+  padding: 120px 0 120px 0;
+}
 
-.main-benefits .benefits-header {font-size: 20px;
-font-weight: 500;
-line-height: 1.2;
-letter-spacing: 0.02em;
-color: #2E2F42;}
+.main-benefits .section-header {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: capitalize;
+  color: #2e2f42;
+}
 
-.benefits-paragraph {
-color: #434455;
-letter-spacing: 0.02em;}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+.benefits-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.benefits-list .benefit-item {
+  flex-basis: calc((100% - 24px) / 4);
+}
+
+.main-benefits .benefits-header {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+  margin-bottom: 8px;
+}
+
+.benefits-list .benefits-paragraph {
+  color: #434455;
+  letter-spacing: 0.02em;
+}
 
 /*OUR TEAM*/
 
 .our-team {
-text-align: center;
-background-color: #F4F4FD;
+  text-align: center;
+  background-color: #f4f4fd;
+  padding: 120px 0 120px 0;
+}
+.team-list {
+  display: flex;
+  gap: 24px;
+}
+.member-name {
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  flex-basis: calc((100% - 72px) / 4);
+}
+.member-name .hand {
+  padding: 32px 0;
 }
 .our-team .section-header {
-font-size: 36px;
-font-weight: 500;
-line-height: 1.11;
-letter-spacing: 0.02em;
-text-align: center;
-text-transform: capitalize;
-color: #2E2F42;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: capitalize;
+  color: #2e2f42;
+  margin-bottom: 72px;
 }
-.our-team li {background-color: #fff;}
+.our-team li {
+  background-color: #fff;
+}
 
-.our-team .worker-name {font-size: 20px;
-font-weight: 500;
-line-height: 1.2;
-text-align: center;
-text-transform: capitalize;
-letter-spacing: 0.02em;
-color: #2E2F42;}
+.our-team .worker-name {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: capitalize;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+  margin-bottom: 8px;
+}
 
+.our-team .worker-profile {
+  color: #434455;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+}
 
-.our-team .worker-profile {color: #434455;
-font-size: 16px;
-letter-spacing: 0.02em;}
- 
 /*OUT PORTFOLIO*/
- 
-.our-portfolio {color: #434455;
-font-size: 36px;
-line-height: 1.11;}
+
+.our-portfolio {
+  color: #434455;
+  font-size: 36px;
+  line-height: 1.11;
+  padding: 120px 0 120px 0;
+}
 
 .our-portfolio .section-header {
-font-size: 36px;
-font-weight: 500;
-line-height: 1.11;
-letter-spacing: 0.02em;
-text-align: center;
-text-transform: capitalize;
-color: #2E2F42;}
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: capitalize;
+  color: #2e2f42;
+  margin-bottom: 72px;
+}
+.portfolio-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  column-gap: 24px;
+  row-gap: 48px;
+}
+
+.porfolio-square {
+  width: calc((100% - 48px) / 3);
+}
+.porfolio-square .hand {
+  padding: 32px 16px;
+  border: 1px solid #e7e9fc;
+  border-top: none;
+}
 
 .our-portfolio .portfolio-tools {
-font-size: 20px;
-font-weight: 500;
-line-height: 1.2;
-text-transform: capitalize;
-letter-spacing: 0.02em;
-color: #2E2F42;}
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-transform: capitalize;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+  margin-bottom: 8px;
+}
 
 .our-portfolio .portfolio-paragraph {
-font-size: 16px;
-letter-spacing: 0.02em;
-line-height: 1.5;
-color: #434455;}
+  font-size: 16px;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  color: #434455;
+}
 
+/*FOOTER*/
+.page-footer {
+  color: #f4f4fd;
+  background-color: #2e2f42;
+  padding: 100px 0;
+}
+.page-footer .container p {
+  max-width: 264px;
+}
 
-
-    /*FOOTER*/
-.page-footer {color: #F4F4FD;
-background-color: #2E2F42;}
-
-.page-footer .web-studio-logo{font-family: 'Raleway', sans-serif;
-font-size: 18px;
-font-weight: 700;
-line-height: 1.17;
-letter-spacing: 0.03em;
-text-transform: uppercase;
-color: #4d5ae5;}
+.page-footer .web-studio-logo {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #4d5ae5;
+  display: inline-block;
+  margin-bottom: 16px;
+}
 
 .page-footer .web-studio-logo .second-logo {
-color: #f4f4fd}
+  color: #f4f4fd;
+}
 
 .page-footer .footer-paragraph {
-letter-spacing: 0.02em;}
+  letter-spacing: 0.02em;
+}
