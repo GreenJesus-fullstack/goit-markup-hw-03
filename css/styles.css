@@ -47,6 +47,10 @@ a {
   margin-right: auto;
 }
 
+section {
+  padding: 120px, 0;
+}
+
 /*HEADER*/
 
 .page-header {
