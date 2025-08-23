@@ -122,12 +122,9 @@ address .menu-contacts {
 }
 
 /*MAIN*/
-.section {
-  padding-top: 180px;
-  padding-bottom: 180px;
-}
 
 /*solutions*/
+
 
 .section.main-page {
   background-color: #2e2f42;
@@ -140,7 +137,7 @@ address .menu-contacts {
   letter-spacing: 0.02em;
   background-color: #2e2f42;
 }
-.section .main-page-header {
+.section.main-page-header {
   font-size: 56px;
   font-weight: 700;
   line-height: 1.07;
@@ -174,7 +171,7 @@ address .menu-contacts {
 
 /*OUT BENEFITS*/
 
-.section.main-benefits {
+.section .main-benefits {
   padding: 120px 0 120px 0;
 }
 
@@ -301,10 +298,10 @@ address .menu-contacts {
   row-gap: 48px;
 }
 
-.porfolio-square {
+.portfolio-square {
   width: calc((100% - 48px) / 3);
 }
-.porfolio-square .hand {
+.portfolio-square .hand {
   padding: 32px 16px;
   border: 1px solid #e7e9fc;
   border-top: none;
