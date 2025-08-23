@@ -166,6 +166,10 @@ address .menu-contacts {
 
 /*OUT BENEFITS*/
 
+.section.main-benefits{
+    padding: 120px 0 120px 0;
+}
+
 .main-benefits .section-header {
   font-size: 36px;
   font-weight: 500;
@@ -174,9 +178,8 @@ address .menu-contacts {
   text-align: center;
   text-transform: capitalize;
   color: #2e2f42;
-  padding: 120px 0;
+
 }
-.main-benefits {padding: 120px 0;}
 
 .visually-hidden {
   position: absolute;
@@ -271,7 +274,7 @@ address .menu-contacts {
   font-size: 36px;
   line-height: 1.11;
   border: 1px solid #e7e9fc;
-  padding: 120px 0;
+  padding-top: 120px; padding-bottom: 120px;
 }
 
 .our-portfolio .section-header {
