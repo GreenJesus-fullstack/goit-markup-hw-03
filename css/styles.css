@@ -125,19 +125,14 @@ address .menu-contacts {
 
 /*solutions*/
 
-
-.section.main-page {
-  background-color: #2e2f42;
-  padding: 188px 0;
-  text-align: center;
-}
 .main-page {
   text-align: center;
   color: #fff;
   letter-spacing: 0.02em;
   background-color: #2e2f42;
+  padding: 188px 0;
 }
-.section.main-page-header {
+.main-page-header {
   font-size: 56px;
   font-weight: 700;
   line-height: 1.07;
@@ -171,9 +166,6 @@ address .menu-contacts {
 
 /*OUT BENEFITS*/
 
-.section .main-benefits {
-  padding: 120px 0 120px 0;
-}
 
 .main-benefits .section-header {
   font-size: 36px;
@@ -183,6 +175,7 @@ address .menu-contacts {
   text-align: center;
   text-transform: capitalize;
   color: #2e2f42;
+  padding: 120px 0;
 }
 
 .visually-hidden {
@@ -204,7 +197,7 @@ address .menu-contacts {
 }
 
 .benefits-list .benefit-item {
-  flex-basis: calc((100% - 24px) / 4);
+  width: calc((100% - 72px) / 4);
 }
 
 .main-benefits .benefits-header {
@@ -277,7 +270,7 @@ address .menu-contacts {
   color: #434455;
   font-size: 36px;
   line-height: 1.11;
-  padding: 120px 0 120px 0;
+  border: 1px solid #e7e9fc;
 }
 
 .our-portfolio .section-header {
@@ -300,6 +293,7 @@ address .menu-contacts {
 
 .portfolio-square {
   width: calc((100% - 48px) / 3);
+  padding: 32px 16px
 }
 .portfolio-square .hand {
   padding: 32px 16px;
