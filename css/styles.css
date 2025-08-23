@@ -166,7 +166,10 @@ address .menu-contacts {
 
 /*OUT BENEFITS*/
 .section.main-benefits {
-  padding: 120px 0;
+  padding-top: 120px;
+  padding-bottom: 120px;
+  padding-left: 0;
+  padding-right: 0;
 }
 .main-benefits .section-header {
   font-size: 36px;
